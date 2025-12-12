@@ -1,0 +1,91 @@
+/* Hide Reels Tab */
+body.hide-reels a[href^="/reels/"] {
+    display: none !important;
+}
+
+/* Hide Explore Tab */
+body.hide-explore a[href^="/explore/"] {
+    display: none !important;
+}
+
+/* Hide Feed Posts & Spinners (Home) */
+body.hide-home main[role="main"] article,
+body.hide-home svg[aria-label="Loading..."],
+body.hide-home svg[aria-label="Loading"],
+body.hide-home [role="progressbar"],
+body.hide-home [data-visualcompletion="loading-state"],
+body.hide-home .productive-insta-hidden {
+    display: none !important;
+}
+
+/* Hide Search - target the link that contains the search SVG */
+body.hide-search a:has(svg[aria-label="Search"]) {
+    display: none !important;
+}
+
+/* Hide Notifications - target the link */
+body.hide-notifications a:has(svg[aria-label="Notifications"]) {
+    display: none !important;
+}
+
+/* Hide Reels Tab */
+body.hide-reels a[href^="/reels/"] {
+    display: none !important;
+}
+
+/* Hide Explore Tab */
+body.hide-explore a[href^="/explore/"] {
+    display: none !important;
+}
+
+/* Hide Feed Posts & Spinners (Home) */
+body.hide-home main[role="main"] article,
+body.hide-home svg[aria-label="Loading..."],
+body.hide-home svg[aria-label="Loading"],
+body.hide-home [role="progressbar"],
+body.hide-home [data-visualcompletion="loading-state"],
+body.hide-home .productive-insta-hidden {
+    display: none !important;
+}
+
+/* Hide Search - target the link that contains the search SVG */
+body.hide-search a:has(svg[aria-label="Search"]) {
+    display: none !important;
+}
+
+/* Hide Notifications - target the link */
+body.hide-notifications a:has(svg[aria-label="Notifications"]) {
+    display: none !important;
+}
+
+/* Hide Create - only target the immediate link/button, not divs */
+body.hide-create a:has(svg[aria-label="New post"]) {
+    display: none !important;
+}
+
+body.hide-create span:has(svg[aria-label="New post"]) {
+    display: none !important;
+}
+
+/* Popup footer buttons (for extension popup appearance) */
+.popup-footer-buttons {
+    /* position: fixed; */
+    left: 15px;
+    right: 15px;
+    bottom: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.popup-footer-button {
+    flex: 1 1 48%;
+    display: inline-block;
+    text-align: center;
+    padding: 6px 8px;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.95);
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+}
